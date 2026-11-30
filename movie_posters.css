@@ -1,0 +1,41 @@
+.poster-placeholder {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: #b30000;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    box-sizing: border-box;
+    border: 2px solid #ff4d4d;
+}
+
+.poster-title {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.poster-genre {
+    font-size: 14px;
+    margin-bottom: 5px;
+    font-style: italic;
+}
+
+.poster-year {
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.poster-label {
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-top: auto;
+    padding: 5px 10px;
+    background-color: rgba(255, 255, 255, 0.2);
+    border-radius: 3px;
+} 
